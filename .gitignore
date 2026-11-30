@@ -2,3 +2,5 @@ test.ml
 _opam
 *.cmi
 *.cmo
+inputs/
+_build/
