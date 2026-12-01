@@ -1,4 +1,5 @@
 (executables
  (names test day01)
- (flags (:standard -warn-error -a))
+ (flags
+  (:standard -warn-error -a))
  (libraries aoc2026))
