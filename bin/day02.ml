@@ -2,8 +2,7 @@
 
 let real = "inputs/day02.txt"
 let example = "inputs/day02-example.txt"
-let beacons = "roygbv"
-let translate = String.index beacons
+let translate = String.index "roygbv"
 let dist a b = if a < b then b - a else b + 6 - a
 
 let shared puzzle =
